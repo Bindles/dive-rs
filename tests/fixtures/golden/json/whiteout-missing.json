@@ -1,0 +1,198 @@
+{
+  "layer": [
+    {
+      "index": 0,
+      "id": "l00",
+      "digestId": "sha256:1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a1a",
+      "sizeBytes": 805,
+      "command": "base",
+      "fileList": [
+        {
+          "path": "d/sub/y.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 500,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "d/sub",
+          "typeFlag": 53,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 2147484141,
+          "uid": 0,
+          "gid": 0,
+          "isDir": true
+        },
+        {
+          "path": "d/x.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 300,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "d",
+          "typeFlag": 53,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 2147484141,
+          "uid": 0,
+          "gid": 0,
+          "isDir": true
+        },
+        {
+          "path": "gone.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 5,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "l01",
+      "digestId": "sha256:2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b2b",
+      "sizeBytes": 323,
+      "command": "whiteouts",
+      "fileList": [
+        {
+          "path": "d/.wh.sub",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "d/new.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 4,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "d/x.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 300,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "",
+          "typeFlag": 0,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 0,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "gone.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 19,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "never/.wh.existed",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "",
+          "typeFlag": 0,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 0,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "l02",
+      "digestId": "sha256:3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c3c",
+      "sizeBytes": 310,
+      "command": "again",
+      "fileList": [
+        {
+          "path": "d/x.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 300,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "",
+          "typeFlag": 0,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 0,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "never2.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 10,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        }
+      ]
+    }
+  ],
+  "image": {
+    "sizeBytes": 1438,
+    "inefficientBytes": 924,
+    "efficiencyScore": 0.6800825593395253,
+    "fileReference": [
+      {
+        "count": 3,
+        "sizeBytes": 900,
+        "file": "/d/x.txt"
+      },
+      {
+        "count": 2,
+        "sizeBytes": 24,
+        "file": "/gone.txt"
+      }
+    ]
+  }
+}

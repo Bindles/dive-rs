@@ -1,0 +1,378 @@
+{
+  "layer": [
+    {
+      "index": 0,
+      "id": "l00",
+      "digestId": "sha256:dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "sizeBytes": 849,
+      "command": "#(nop) ADD dir:base in / ",
+      "fileList": [
+        {
+          "path": "a/b/.hidden",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 7,
+          "fileMode": 384,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "a/b/c/d/e/f/leaf.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 5,
+          "fileMode": 416,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "a/b/c/d/e/f",
+          "typeFlag": 53,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 2147484136,
+          "uid": 7,
+          "gid": 8,
+          "isDir": true
+        },
+        {
+          "path": "",
+          "typeFlag": 0,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 0,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "",
+          "typeFlag": 0,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 0,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "",
+          "typeFlag": 0,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 0,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "a/b/dupe.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 14,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "a/b/setgid",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 300,
+          "fileMode": 4194797,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "a/b/setuid",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 500,
+          "fileMode": 8389101,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "a/b/sticky/file",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 3,
+          "fileMode": 438,
+          "uid": 123456,
+          "gid": 654321,
+          "isDir": false
+        },
+        {
+          "path": "a/b/sticky",
+          "typeFlag": 53,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 2148532735,
+          "uid": 0,
+          "gid": 0,
+          "isDir": true
+        },
+        {
+          "path": "a/b/unicode-é中文.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 8,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "a/b/with space.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 6,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "",
+          "typeFlag": 0,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 0,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "",
+          "typeFlag": 0,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 0,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "l01",
+      "digestId": "sha256:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "sizeBytes": 3588,
+      "command": "layer two",
+      "fileList": [
+        {
+          "path": "a/b/c/d/e/f/leaf.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 8,
+          "fileMode": 416,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "a/b/c/d/e/f",
+          "typeFlag": 53,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 2147484136,
+          "uid": 0,
+          "gid": 0,
+          "isDir": true
+        },
+        {
+          "path": "",
+          "typeFlag": 0,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 0,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "",
+          "typeFlag": 0,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 0,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "",
+          "typeFlag": 0,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 0,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "a/b/extra",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 1024,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "a/b/extra2",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 1024,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "a/b/extra3",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 1024,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "a/b/setuid",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 500,
+          "fileMode": 493,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "",
+          "typeFlag": 0,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 0,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "",
+          "typeFlag": 0,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 0,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "l02",
+      "digestId": "sha256:ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "sizeBytes": 1028,
+      "command": "layer three",
+      "fileList": [
+        {
+          "path": "a/.wh.b",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "a/b/.wh.extra",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "a/b/extra2",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 1024,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "",
+          "typeFlag": 0,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 0,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "",
+          "typeFlag": 0,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 0,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "top.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 4,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        }
+      ]
+    }
+  ],
+  "image": {
+    "sizeBytes": 5465,
+    "inefficientBytes": 4085,
+    "efficiencyScore": 0.531095211887727,
+    "fileReference": [
+      {
+        "count": 2,
+        "sizeBytes": 2048,
+        "file": "/a/b/extra2"
+      },
+      {
+        "count": 2,
+        "sizeBytes": 1024,
+        "file": "/a/b/extra"
+      },
+      {
+        "count": 2,
+        "sizeBytes": 1000,
+        "file": "/a/b/setuid"
+      },
+      {
+        "count": 2,
+        "sizeBytes": 13,
+        "file": "/a/b/c/d/e/f/leaf.txt"
+      }
+    ]
+  }
+}

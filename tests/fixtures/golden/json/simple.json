@@ -1,0 +1,408 @@
+{
+  "layer": [
+    {
+      "index": 0,
+      "id": "l00",
+      "digestId": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+      "sizeBytes": 84388,
+      "command": "#(nop) ADD file:base in / ",
+      "fileList": [
+        {
+          "path": "bin/sh",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 40010,
+          "fileMode": 493,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "bin",
+          "typeFlag": 53,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 2147484141,
+          "uid": 0,
+          "gid": 0,
+          "isDir": true
+        },
+        {
+          "path": "etc/os-release",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 23,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "etc",
+          "typeFlag": 53,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 2147484141,
+          "uid": 0,
+          "gid": 0,
+          "isDir": true
+        },
+        {
+          "path": "usr/bin/tool",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 12000,
+          "fileMode": 493,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "usr/bin/tool-hard",
+          "typeFlag": 49,
+          "linkName": "usr/bin/tool",
+          "size": 0,
+          "fileMode": 493,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "usr/bin/tool-link",
+          "typeFlag": 50,
+          "linkName": "tool",
+          "size": 0,
+          "fileMode": 134218239,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "usr/bin",
+          "typeFlag": 53,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 2147484141,
+          "uid": 0,
+          "gid": 0,
+          "isDir": true
+        },
+        {
+          "path": "usr/lib/data.bin",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 30000,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "usr/lib/keep.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 5,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "usr/lib",
+          "typeFlag": 53,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 2147484141,
+          "uid": 0,
+          "gid": 0,
+          "isDir": true
+        },
+        {
+          "path": "usr",
+          "typeFlag": 53,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 2147484141,
+          "uid": 0,
+          "gid": 0,
+          "isDir": true
+        },
+        {
+          "path": "var/cache/old.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 1500,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "var/cache/old2.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 850,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "var/cache",
+          "typeFlag": 53,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 2147484141,
+          "uid": 0,
+          "gid": 0,
+          "isDir": true
+        },
+        {
+          "path": "var",
+          "typeFlag": 53,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 2147484141,
+          "uid": 0,
+          "gid": 0,
+          "isDir": true
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "l01",
+      "digestId": "sha256:2222222222222222222222222222222222222222222222222222222222222222",
+      "sizeBytes": 67045,
+      "command": "apk add --no-cache curl \u0026\u0026 echo build",
+      "fileList": [
+        {
+          "path": "app/config.toml",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 18,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "app/dup.bin",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 30000,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "app/main",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 25000,
+          "fileMode": 493,
+          "uid": 1000,
+          "gid": 1000,
+          "isDir": false
+        },
+        {
+          "path": "app",
+          "typeFlag": 53,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 2147484141,
+          "uid": 0,
+          "gid": 0,
+          "isDir": true
+        },
+        {
+          "path": "etc/os-release",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 23,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "",
+          "typeFlag": 0,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 0,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "usr/bin/tool",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 12000,
+          "fileMode": 493,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "",
+          "typeFlag": 0,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 0,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "",
+          "typeFlag": 0,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 0,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "var/cache/.wh.old.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "var/cache/new.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 4,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "",
+          "typeFlag": 0,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 0,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "",
+          "typeFlag": 0,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 0,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "l02",
+      "digestId": "sha256:3333333333333333333333333333333333333333333333333333333333333333",
+      "sizeBytes": 25006,
+      "command": "add-user-data  # multi\nline command",
+      "fileList": [
+        {
+          "path": ".wh.var",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "app/main",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 25000,
+          "fileMode": 493,
+          "uid": 1000,
+          "gid": 1000,
+          "isDir": false
+        },
+        {
+          "path": "app/new.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 6,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "",
+          "typeFlag": 0,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 0,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "opt/empty",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "opt",
+          "typeFlag": 53,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 2147484141,
+          "uid": 0,
+          "gid": 0,
+          "isDir": true
+        }
+      ]
+    }
+  ],
+  "image": {
+    "sizeBytes": 176439,
+    "inefficientBytes": 75546,
+    "efficiencyScore": 0.7816639178412936,
+    "fileReference": [
+      {
+        "count": 2,
+        "sizeBytes": 50000,
+        "file": "/app/main"
+      },
+      {
+        "count": 2,
+        "sizeBytes": 24000,
+        "file": "/usr/bin/tool"
+      },
+      {
+        "count": 2,
+        "sizeBytes": 1500,
+        "file": "/var/cache/old.txt"
+      },
+      {
+        "count": 2,
+        "sizeBytes": 46,
+        "file": "/etc/os-release"
+      }
+    ]
+  }
+}

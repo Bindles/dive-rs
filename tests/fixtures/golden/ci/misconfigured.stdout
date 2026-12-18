@@ -1,0 +1,16 @@
+  Using CI config: golden/ci-bad.yaml
+[1mImage Source: [0mdocker-archive://archives/clean.tar
+[1mExtracting image from docker-archive...[0m (this can take a while for large images)
+[1mAnalyzing image...[0m
+  efficiency: 100.0000 %
+  wastedBytes: 0 bytes (0 B)
+  userWastedPercent: 0.0000 %
+[1mInefficient Files:[0m
+Count  Wasted Space  File Path
+None
+[1mResults:[0m
+  CONFIGURED   : highestUserWastedPercent: test
+  CONFIGURED   : highestWastedBytes: rule disabled
+  [1;7;31mMISCONFIGURED[0m: lowestEfficiency: lowestEfficiency config value is outside allowed range (0-1), given '2'
+[31mCI Misconfigured[0m
+

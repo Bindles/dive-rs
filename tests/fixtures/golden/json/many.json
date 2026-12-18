@@ -1,0 +1,500 @@
+{
+  "layer": [
+    {
+      "index": 0,
+      "id": "l00",
+      "digestId": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "sizeBytes": 2056,
+      "command": "step 0",
+      "fileList": [
+        {
+          "path": "layer0/file.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 8,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "layer0",
+          "typeFlag": 53,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 2147484141,
+          "uid": 0,
+          "gid": 0,
+          "isDir": true
+        },
+        {
+          "path": "shared/a.bin",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 1024,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "shared/b.bin",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 1024,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "shared",
+          "typeFlag": 53,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 2147484141,
+          "uid": 0,
+          "gid": 0,
+          "isDir": true
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "l01",
+      "digestId": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "sizeBytes": 2064,
+      "command": "step 1",
+      "fileList": [
+        {
+          "path": "layer0/.wh.file.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "",
+          "typeFlag": 0,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 0,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "layer1/file.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 16,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "layer1",
+          "typeFlag": 53,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 2147484141,
+          "uid": 0,
+          "gid": 0,
+          "isDir": true
+        },
+        {
+          "path": "shared/a.bin",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 1024,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "shared/b.bin",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 1024,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "shared",
+          "typeFlag": 53,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 2147484141,
+          "uid": 0,
+          "gid": 0,
+          "isDir": true
+        }
+      ]
+    },
+    {
+      "index": 2,
+      "id": "l02",
+      "digestId": "sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc",
+      "sizeBytes": 2072,
+      "command": "step 2",
+      "fileList": [
+        {
+          "path": "layer1/.wh.file.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "",
+          "typeFlag": 0,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 0,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "layer2/file.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 24,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "layer2",
+          "typeFlag": 53,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 2147484141,
+          "uid": 0,
+          "gid": 0,
+          "isDir": true
+        },
+        {
+          "path": "shared/a.bin",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 1024,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "shared/b.bin",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 1024,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "shared",
+          "typeFlag": 53,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 2147484141,
+          "uid": 0,
+          "gid": 0,
+          "isDir": true
+        }
+      ]
+    },
+    {
+      "index": 3,
+      "id": "l03",
+      "digestId": "sha256:dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+      "sizeBytes": 2080,
+      "command": "step 3",
+      "fileList": [
+        {
+          "path": "layer2/.wh.file.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "",
+          "typeFlag": 0,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 0,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "layer3/file.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 32,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "layer3",
+          "typeFlag": 53,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 2147484141,
+          "uid": 0,
+          "gid": 0,
+          "isDir": true
+        },
+        {
+          "path": "shared/a.bin",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 1024,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "shared/b.bin",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 1024,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "shared",
+          "typeFlag": 53,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 2147484141,
+          "uid": 0,
+          "gid": 0,
+          "isDir": true
+        }
+      ]
+    },
+    {
+      "index": 4,
+      "id": "l04",
+      "digestId": "sha256:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee",
+      "sizeBytes": 2088,
+      "command": "step 4",
+      "fileList": [
+        {
+          "path": "layer3/.wh.file.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "",
+          "typeFlag": 0,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 0,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "layer4/file.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 40,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "layer4",
+          "typeFlag": 53,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 2147484141,
+          "uid": 0,
+          "gid": 0,
+          "isDir": true
+        },
+        {
+          "path": "shared/a.bin",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 1024,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "shared/b.bin",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 1024,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "shared",
+          "typeFlag": 53,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 2147484141,
+          "uid": 0,
+          "gid": 0,
+          "isDir": true
+        }
+      ]
+    },
+    {
+      "index": 5,
+      "id": "l05",
+      "digestId": "sha256:ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+      "sizeBytes": 2096,
+      "command": "step 5",
+      "fileList": [
+        {
+          "path": "layer4/.wh.file.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "",
+          "typeFlag": 0,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 0,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "layer5/file.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 48,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "layer5",
+          "typeFlag": 53,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 2147484141,
+          "uid": 0,
+          "gid": 0,
+          "isDir": true
+        },
+        {
+          "path": "shared/a.bin",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 1024,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "shared/b.bin",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 1024,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "shared",
+          "typeFlag": 53,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 2147484141,
+          "uid": 0,
+          "gid": 0,
+          "isDir": true
+        }
+      ]
+    }
+  ],
+  "image": {
+    "sizeBytes": 12456,
+    "inefficientBytes": 12408,
+    "efficiencyScore": 0.1682723185613359,
+    "fileReference": [
+      {
+        "count": 6,
+        "sizeBytes": 6144,
+        "file": "/shared/b.bin"
+      },
+      {
+        "count": 6,
+        "sizeBytes": 6144,
+        "file": "/shared/a.bin"
+      },
+      {
+        "count": 2,
+        "sizeBytes": 40,
+        "file": "/layer4/file.txt"
+      },
+      {
+        "count": 2,
+        "sizeBytes": 32,
+        "file": "/layer3/file.txt"
+      },
+      {
+        "count": 2,
+        "sizeBytes": 24,
+        "file": "/layer2/file.txt"
+      },
+      {
+        "count": 2,
+        "sizeBytes": 16,
+        "file": "/layer1/file.txt"
+      },
+      {
+        "count": 2,
+        "sizeBytes": 8,
+        "file": "/layer0/file.txt"
+      }
+    ]
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "layer": [
+    {
+      "index": 0,
+      "id": "l00",
+      "digestId": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+      "sizeBytes": 100,
+      "command": "add base",
+      "fileList": [
+        {
+          "path": "dir/a.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 100,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "dir",
+          "typeFlag": 53,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 2147484141,
+          "uid": 0,
+          "gid": 0,
+          "isDir": true
+        }
+      ]
+    },
+    {
+      "index": 1,
+      "id": "l01",
+      "digestId": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb",
+      "sizeBytes": 500,
+      "command": "add user files",
+      "fileList": [
+        {
+          "path": "dir/b.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 200,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "dir/c.txt",
+          "typeFlag": 48,
+          "linkName": "",
+          "size": 300,
+          "fileMode": 420,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        },
+        {
+          "path": "",
+          "typeFlag": 0,
+          "linkName": "",
+          "size": 0,
+          "fileMode": 0,
+          "uid": 0,
+          "gid": 0,
+          "isDir": false
+        }
+      ]
+    }
+  ],
+  "image": {
+    "sizeBytes": 600,
+    "inefficientBytes": 0,
+    "efficiencyScore": 1,
+    "fileReference": []
+  }
+}

@@ -1,0 +1,13 @@
+Builds and analyzes a docker image from a Dockerfile (this is a thin wrapper for the `docker build` command).
+
+Usage:
+  dive build [any valid `docker build` arguments] [flags]
+
+Flags:
+  -h, --help   help for build
+
+Global Flags:
+      --config string   config file (default is $HOME/.dive.yaml, ~/.config/dive/*.yaml, or $XDG_CONFIG_HOME/dive.yaml)
+  -i, --ignore-errors   ignore image parsing errors and run the analysis anyway
+      --source string   The container engine to fetch the image from. Allowed values: docker, podman, docker-archive (default "docker")
+  -v, --version         display version number

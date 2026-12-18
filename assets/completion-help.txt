@@ -1,0 +1,22 @@
+Generate the autocompletion script for dive for the specified shell.
+See each sub-command's help for details on how to use the generated script.
+
+Usage:
+  dive completion [command]
+
+Available Commands:
+  bash        Generate the autocompletion script for bash
+  fish        Generate the autocompletion script for fish
+  powershell  Generate the autocompletion script for powershell
+  zsh         Generate the autocompletion script for zsh
+
+Flags:
+  -h, --help   help for completion
+
+Global Flags:
+      --config string   config file (default is $HOME/.dive.yaml, ~/.config/dive/*.yaml, or $XDG_CONFIG_HOME/dive.yaml)
+  -i, --ignore-errors   ignore image parsing errors and run the analysis anyway
+      --source string   The container engine to fetch the image from. Allowed values: docker, podman, docker-archive (default "docker")
+  -v, --version         display version number
+
+Use "dive completion [command] --help" for more information about a command.

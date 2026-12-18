@@ -1,0 +1,33 @@
+Generate the autocompletion script for the bash shell.
+
+This script depends on the 'bash-completion' package.
+If it is not installed already, you can install it via your OS's package manager.
+
+To load completions in your current shell session:
+
+	source <(dive completion bash)
+
+To load completions for every new session, execute once:
+
+#### Linux:
+
+	dive completion bash > /etc/bash_completion.d/dive
+
+#### macOS:
+
+	dive completion bash > $(brew --prefix)/etc/bash_completion.d/dive
+
+You will need to start a new shell for this setup to take effect.
+
+Usage:
+  dive completion bash
+
+Flags:
+  -h, --help              help for bash
+      --no-descriptions   disable completion descriptions
+
+Global Flags:
+      --config string   config file (default is $HOME/.dive.yaml, ~/.config/dive/*.yaml, or $XDG_CONFIG_HOME/dive.yaml)
+  -i, --ignore-errors   ignore image parsing errors and run the analysis anyway
+      --source string   The container engine to fetch the image from. Allowed values: docker, podman, docker-archive (default "docker")
+  -v, --version         display version number

@@ -1,0 +1,19 @@
+  Using default CI config
+[1mImage Source: [0mdocker-archive://archives/deep.tar
+[1mExtracting image from docker-archive...[0m (this can take a while for large images)
+[1mAnalyzing image...[0m
+  efficiency: 53.1095 %
+  wastedBytes: 4085 bytes (4.1 kB)
+  userWastedPercent: 88.4965 %
+[1mInefficient Files:[0m
+Count  Wasted Space  File Path
+    2        2.0 kB  /a/b/extra2
+    2        1.0 kB  /a/b/extra
+    2        1.0 kB  /a/b/setuid
+    2          13 B  /a/b/c/d/e/f/leaf.txt
+[1mResults:[0m
+  [1;7;31mFAIL[0m: highestUserWastedPercent: too many bytes wasted, relative to the user bytes added (%-user-wasted-bytes=0.8849653379549394 > threshold=0.1)
+  [34mSKIP[0m: highestWastedBytes: rule disabled
+  [1;7;31mFAIL[0m: lowestEfficiency: image efficiency is too low (efficiency=0.531095211887727 < threshold=0.9)
+[31mResult:FAIL [Total:3] [Passed:0] [Failed:2] [Warn:0] [Skipped:1][0m
+

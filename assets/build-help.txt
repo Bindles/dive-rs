@@ -1,0 +1,3 @@
+[1mBuilding image...[0m
+cannot build image
+cannot find docker client executable

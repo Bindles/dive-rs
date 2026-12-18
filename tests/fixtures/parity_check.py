@@ -172,6 +172,12 @@ def main():
         os.makedirs(work)
     setup(work)
     cases = scenarios(work)
+    if shutil.which("docker"):
+        docker_cases = {"err:build-no-docker", "err:docker-source-missing"}
+        before = len(cases)
+        cases = [sc for sc in cases if sc["name"] not in docker_cases]
+        if len(cases) != before:
+            print(f"skipped {before - len(cases)} docker-dependent error cases: docker is installed")
     failures = []
     for sc in cases:
         name, kind, args = sc["name"], sc["kind"], sc["args"]
